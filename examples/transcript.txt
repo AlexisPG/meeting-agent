@@ -1,0 +1,9 @@
+Meeting: Sprint Planning
+Date: 2026-03-05
+Attendees: Alexis, Marie
+
+Alexis: We need to finalize priorities.
+
+Decision: launch beta in May.
+
+Action: Marie prepares roadmap by March 15.
